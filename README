@@ -1,0 +1,20 @@
+# Studi Kasus Array JavaScript
+
+Program ini dibuat menggunakan JavaScript
+untuk mengolah data dengan Array.
+
+## 1. Array Nilai Siswa
+Program ini menyimpan beberapa nilai siswa
+dalam satu array. Data nilai kemudian
+diolah untuk menghitung total dan rata-rata
+nilai siswa.
+
+## 2. Array Data Penjualan
+Program ini menyimpan data penjualan
+beberapa produk dalam satu array.
+Program menghitung total penjualan
+dari seluruh produk.
+
+## Tujuan
+Memahami penggunaan array untuk menyimpan
+dan mengolah banyak data dalam JavaScript.
