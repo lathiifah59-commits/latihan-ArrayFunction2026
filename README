@@ -1,13 +1,50 @@
 
-# Studi Kasus Array dan Function
 
-Program ini dibuat menggunakan JavaScript untuk mengolah data menggunakan Array dan Function.
+# Tugas Mandiri Pemrograman Web
+## Integrasi Array dan Function dalam JavaScript
 
-## 1. Array Nilai Siswa
-Program ini menyimpan data nilai tugas dan nilai ujian siswa. Nilai akhir dihitung dengan bobot tugas 40% dan ujian 60%. Program juga menentukan status ketuntasan siswa.
+Nama: Lathiifah Soduqotihin
+Kelas: XI RPL 2
+NIS: (isi NIS kamu)
 
-## 2. Array Data Penjualan
-Program ini menyimpan data penjualan beberapa produk. Data penjualan diolah menggunakan Function untuk menghitung total penjualan.
+## 1. Inventaris Laboratorium Komputer
+Program menggunakan Array untuk menyimpan daftar perangkat laboratorium.
 
-## Tujuan
-Memahami penggunaan Array dan Function untuk menyimpan, mengolah, dan menampilkan data.
+Function:
+- tampilkanBarang() untuk menampilkan barang.
+- tambahBarang() untuk menambahkan barang.
+- cariBarang() untuk mencari barang.
+- hapusBarang() untuk menghapus barang.
+
+## 2. Pengolahan Nilai Praktik Siswa
+Program menggunakan Array untuk menyimpan nilai praktik siswa.
+
+Function:
+- tampilkanNilai() untuk menampilkan nilai.
+- hitungRataRata() untuk menghitung rata-rata.
+- hitungJumlahTuntas() untuk menghitung siswa tuntas.
+
+## Cara Menjalankan
+Jalankan melalui terminal VS Code menggunakan Node.js.
+
+node 01-inventaris-lab.js
+
+node 02-pengolahan-nilai.js
+
+## Hasil Pengujian
+Inventaris:
+Barang Webcam berhasil ditambahkan.
+Monitor ditemukan pada indeks 2.
+Mouse berhasil dihapus.
+
+Nilai praktik:
+Jumlah siswa: 6
+Nilai rata-rata: 77.5
+Jumlah tuntas: 4
+Jumlah belum tuntas: 2
+
+Pengujian nilai:
+Jumlah siswa: 5
+Nilai rata-rata: 73
+Jumlah siswa tuntas: 2
+Jumlah siswa belum tuntas: 3
