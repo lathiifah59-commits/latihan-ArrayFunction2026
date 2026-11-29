@@ -1,19 +1,29 @@
-// Array Nilai Siswa
+// Studi Kasus: Mengolah Nilai Akhir Siswa
 
-const nilaiSiswa = [80, 90, 85, 75, 95];
-
-let totalNilai = 0;
-
-console.log("=== DATA NILAI SISWA ===");
-
-for (let i = 0; i < nilaiSiswa.length; i++) {
-    console.log(`Nilai siswa ke-${i + 1}: ${nilaiSiswa[i]}`);
-
-    totalNilai += nilaiSiswa[i];
+function hitungNilaiAkhir(nilaiTugas, nilaiUjian) {
+    const nilaiAkhir = (nilaiTugas * 0.4) + (nilaiUjian * 0.6);
+    return nilaiAkhir;
 }
 
-const rataRata = totalNilai / nilaiSiswa.length;
+function tentukanStatus(nilaiAkhir) {
+    if (nilaiAkhir >= 75) {
+        return "Tuntas";
+    } else {
+        return "Belum Tuntas";
+    }
+}
 
-console.log("-----------------------");
-console.log("Total nilai:", totalNilai);
-console.log("Rata-rata nilai:", rataRata);
+function buatLaporanNilai(nama, nilaiTugas, nilaiUjian) {
+    const nilaiAkhir = hitungNilaiAkhir(nilaiTugas, nilaiUjian);
+    const status = tentukanStatus(nilaiAkhir);
+
+    return `Nama: ${nama}
+Nilai Tugas: ${nilaiTugas}
+Nilai Ujian: ${nilaiUjian}
+Nilai Akhir: ${nilaiAkhir}
+Status: ${status}`;
+}
+
+const laporan = buatLaporanNilai("Andi", 80, 90);
+
+console.log(laporan);
