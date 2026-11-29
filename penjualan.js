@@ -1,16 +1,50 @@
-// Array Data Penjualan
+// Array Data Inventaris Barang
 
-const dataPenjualan = [15000, 20000, 25000, 10000, 30000];
+const dataInventaris = [
+    { nama: "Buku", stok: 20 },
+    { nama: "Pulpen", stok: 30 },
+    { nama: "Pensil", stok: 25 },
+    { nama: "Penghapus", stok: 15 },
+    { nama: "Penggaris", stok: 10 }
+];
 
-let totalPenjualan = 0;
+// Fungsi menghitung total stok
+function hitungTotalStok(data) {
+    let total = 0;
 
-console.log("=== DATA PENJUALAN ===");
+    for (let i = 0; i < data.length; i++) {
+        total += data[i].stok;
+    }
 
-for (let i = 0; i < dataPenjualan.length; i++) {
-    console.log(`Penjualan produk ke-${i + 1}: Rp${dataPenjualan[i]}`);
-
-    totalPenjualan += dataPenjualan[i];
+    return total;
 }
 
-console.log("----------------------");
-console.log("Total penjualan: Rp" + totalPenjualan);
+// Fungsi menentukan status stok
+function tentukanStatus(stok) {
+    if (stok <= 10) {
+        return "Stok Menipis";
+    } else {
+        return "Stok Aman";
+    }
+}
+
+// Fungsi membuat laporan inventaris
+function buatLaporanInventaris(data) {
+    console.log("=== DATA INVENTARIS ===");
+
+    for (let i = 0; i < data.length; i++) {
+        const status = tentukanStatus(data[i].stok);
+
+        console.log(
+            `Barang: ${data[i].nama}, Stok: ${data[i].stok}, Status: ${status}`
+        );
+    }
+
+    const total = hitungTotalStok(data);
+
+    console.log("----------------------");
+    console.log("Total seluruh stok:", total);
+}
+
+// Memanggil fungsi
+buatLaporanInventaris(dataInventaris);
